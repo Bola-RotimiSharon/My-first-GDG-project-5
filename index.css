@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: burlywood;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: black;
+    text-align: center;
+}
+nav ul li {
+    display: inline-flex;
+    margin: 20px;
+}
+nav ul li a {
+    color: rgb(31, 8, 8);
+    text-decoration: none;
+    font-weight: bold;
+}
+ section{
+    background-color: beige;
+    margin: 30px auto;
+    padding: 20px;
+    width: 85%;
+    border-radius: 15px;
+    line-height: 2;
+ }
+ .goal-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px
+ }
+ .Goalpic{
+    width: 200px;
+    height: auto;
+ }
+
+
+
+
+
